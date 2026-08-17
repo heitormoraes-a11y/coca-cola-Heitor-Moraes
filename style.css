@@ -119,7 +119,7 @@ p {
     margin: initial;
 }
 .footer {
-    background-color: rgb(48, 100, 151);
+    background-color: red;
     padding: 40px 120px;
     display: flex;
     justify-content: space-between;
@@ -152,4 +152,8 @@ p {
     background-image: url(assets/faYoutube.png);
     background-size: contain;
     background-position: center;
+}
+
+@media (max-widht: 380px) {
+    
 }
